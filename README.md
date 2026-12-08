@@ -15,3 +15,5 @@ python3 main.py
 ```
 
 Writes the formula (598 characters) to `/output/entry.txt`. Pure stdlib, no network, deterministic.
+
+Options: `--output PATH` writes to a custom path instead, and `--print` prints the formula to stdout without writing a file. Before writing, the program validates the formula: it must be non-blank, within the 1–600 character gate, and contain all six stage keywords (SOLANA, INGEST, SCORE, DECIDE, ALERT, OPS), failing loudly otherwise.
